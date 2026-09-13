@@ -11,11 +11,11 @@ Navigate through the official documentation below to learn how to configure, cus
 | Documentation Guide | What You'll Learn |
 | :--- | :--- |
 | **[⚙️ Settings Guide](Settings-Guide)** | In-depth walkthrough of every toggle, picker, and slider across all 5 Settings tabs. |
-| **[⚡ Streaming & Playback](Streaming-&-Playback)** | How **Flux Mode** autonomous stream racing works, hardware acceleration, and audio passthrough. |
+| **[⚡ Streaming & Playback](Streaming-and-Playback)** | How **Flux Mode** autonomous stream racing works, hardware acceleration, and audio passthrough. |
 | **[🧩 Addons Guide](Addons-Guide)** | Installing Stremio community addons, debrid integrations, and subtitle providers. |
-| **[👥 Profiles & Parental Controls](Profiles-&-Parental-Controls)** | Multi-profile management, 3D avatars, Cloud Sync, and PIN-protected Kids Mode. |
-| **[⌨️ Keyboard Shortcuts & Diagnostic HUD](Keyboard-Shortcuts-&-HUD)** | All playback hotkeys and accessing the Secret Player Diagnostic HUD. |
-| **[🛠️ Installation & Troubleshooting](Installation-&-Troubleshooting)** | macOS 26+ vs macOS 15+ editions, Gatekeeper verification, and common solutions. |
+| **[👥 Profiles & Parental Controls](Profiles-and-Parental-Controls)** | Multi-profile management, 3D avatars, Cloud Sync, and PIN-protected Kids Mode. |
+| **[⌨️ Keyboard Shortcuts & Diagnostic HUD](Keyboard-Shortcuts-and-HUD)** | All playback hotkeys and accessing the Secret Player Diagnostic HUD. |
+| **[🛠️ Installation & Troubleshooting](Installation-and-Troubleshooting)** | macOS 26+ vs macOS 15+ editions, Gatekeeper verification, and common solutions. |
 
 ---
 
